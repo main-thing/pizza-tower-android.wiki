@@ -13,6 +13,7 @@ Download GameMaker Studio 2 via the direct link [here](https://gms.yoyogames.com
 Download Android Studio Electric Eel via the site [here](https://developer.android.com/studio/archive#Android).
 ![image](https://github.com/main-thing/pizza-tower-android/assets/83129609/e749aee7-124f-4637-9e4c-7787e90697eb)
 
+### **Setting everything up**
 
-
-
+***
+Lazy to rewrite yoyo's article at the moment into a wiki page, so [here](https://help.gamemaker.io/hc/en-us/articles/115001368727-Setting-Up-For-Android) is the link to their setup guide :)
