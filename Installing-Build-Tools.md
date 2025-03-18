@@ -3,7 +3,7 @@
 
 
 
-Download GameMaker Studio 2 via the direct link [here](https://gms.yoyogames.com/GameMaker-Installer-2022.8.1.37.exe), or via the site [here](https://gms.yoyogames.com/ReleaseNotes.html).
+Download GameMaker Studio 2 via the direct link [here](https://gms.yoyogames.com/GameMaker-Installer-2022.8.1.37.exe), or via the site [here](https://gms.yoyogames.com/ReleaseNotes.html) version 2022.8.1.37.
 
 - It is recommended to download the version I've linked here as this is the version of GameMaker Studio 2 I used for this port. Try newer GameMaker Studio 2 versions, they might work aswell :).
 
