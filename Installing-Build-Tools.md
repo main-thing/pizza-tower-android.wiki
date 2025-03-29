@@ -20,5 +20,7 @@ Download Android Studio Electric Eel via the site [here](https://developer.andro
 ### **Setting everything up**
 
 Download GMLive [here](https://yellowafterlife.itch.io/gamemaker-live), and import it into the project.
+tools > Import Local Package > choose GMLive (for GM2022+).yymps
+
 
 Lazy to rewrite yoyo's article for setting up android compilation at the moment into a wiki page, so [here](https://help.gamemaker.io/hc/en-us/articles/115001368727-Setting-Up-For-Android) is the link to their setup guide.
